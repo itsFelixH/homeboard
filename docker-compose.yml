@@ -8,3 +8,8 @@ services:
       - ./data:/app/data
       - ./config.local.yaml:/app/config.local.yaml:ro
     restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
